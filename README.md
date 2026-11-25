@@ -56,3 +56,21 @@ Console.WriteLine(valorMilhas + " milhas equivalem a " + valorQuilometros + " qu
 **Saída:** `10 milhas equivalem a 16,0934 quilômetros.`
 
 **O que aprendi:** cada valor deve existir em um lugar só, dentro de uma variável com nome que diz a verdade. Um número solto no código (como o `10` repetido na conta e no texto) é fácil de esquecer numa alteração.
+
+
+## Exercício 10: Convertendo horas para minutos
+
+Converte um total de minutos em horas completas e minutos restantes, usando divisão e módulo com `int`.
+
+```csharp
+int minutos = 250;
+int minutosPorHora = 60;
+int horas = minutos / minutosPorHora;
+int restantesMinutos = minutos % minutosPorHora;
+
+Console.WriteLine("Tempo: " + horas + " horas e " + restantesMinutos + " minutos");
+```
+
+**Saída:** `Tempo: 4 horas e 10 minutos`
+
+**O que aprendi:** a divisão entre inteiros (`/`) corta a parte decimal e dá as horas completas, e o `%` dá o que sobra. O valor 60 fica em uma variável com nome que diz o que ele é, em vez de solto nas contas.
