@@ -1,6 +1,7 @@
-﻿// EXERCÌCIO 9 - CONVERTENDO DISTÂNCIAS
+﻿// EXERCÌCIO 10 - CONVERTENDO HORAS PARA MINUTOS
+int minutos = 250; // Exemplo de valor em minutos
+int minutosPorHora = 60; // Número de minutos em uma hora
+int horas = minutos / minutosPorHora; // Calculando o número de horas
+int restantesMinutos = minutos % minutosPorHora; // Calculando os minutos restantes
 
-double valorMilhas = 10; // Valor de milhas.
-double valorQuilometros = valorMilhas * 1.60934; // Variável para armazenar o valor em quilômetros
-
-Console.WriteLine(valorMilhas + " milhas equivalem a " + valorQuilometros + " quilômetros.");
+Console.WriteLine("Tempo: " + horas + " horas e " + restantesMinutos + " minutos"); // Exibindo o resultado no console
