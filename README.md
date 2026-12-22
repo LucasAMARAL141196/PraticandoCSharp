@@ -74,3 +74,20 @@ Console.WriteLine("Tempo: " + horas + " horas e " + restantesMinutos + " minutos
 **Saída:** `Tempo: 4 horas e 10 minutos`
 
 **O que aprendi:** a divisão entre inteiros (`/`) corta a parte decimal e dá as horas completas, e o `%` dá o que sobra. O valor 60 fica em uma variável com nome que diz o que ele é, em vez de solto nas contas.
+
+
+## Exercício 11: Calculando a área de um retângulo
+
+Calcula a área de um terreno retangular multiplicando largura e comprimento, usando `double`.
+
+```csharp
+double largura = 10.5;
+double comprimento = 20.3;
+double area = largura * comprimento;
+
+Console.WriteLine("A área do terreno é: " + area + " metros quadrados.");
+```
+
+**Saída:** `A área do terreno é: 213,15 metros quadrados.`
+
+**O que aprendi:** o resultado do cálculo também vai em uma variável, e o código usa só as variáveis na conta, sem números soltos.
