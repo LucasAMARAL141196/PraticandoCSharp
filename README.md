@@ -109,4 +109,20 @@ Console.WriteLine("A média das notas é: " + mediaDeNotas);
 
 **Saída:** `A média das notas é: 8,2`
 
+
+## Exercício 13: Convertendo tipos
+
+Converte o peso de um container (`decimal`) em um número inteiro de veículos, usando conversão explícita.
+
+```csharp
+decimal pesoContainer = 18.75m;
+int veiculosNecessarios = (int) pesoContainer;
+
+Console.WriteLine("Veículos necessários: " + veiculosNecessarios);
+```
+
+**Saída:** `Veículos necessários: 18`
+
+**O que aprendi:** ao converter de um tipo maior para um menor (`decimal` para `int`), a conversão é explícita, com o tipo entre parênteses, e a parte decimal é cortada, sem arredondar. Também percebi que o resultado do exercício (18) não cobre toda a carga na vida real, porque sobram 0,75 tonelada.
+
 **O que aprendi:** o `float` exige o sufixo `f` no número. Os parênteses fazem a soma acontecer antes da divisão, porque o C# calcula divisão e multiplicação antes de soma e subtração.
