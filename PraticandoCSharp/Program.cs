@@ -1,9 +1,6 @@
-﻿// EXERCÌCIO 12 - MÉDIA DE NOTAS
+﻿// EXERCÌCIO 13 - CONVERTENDO TIPOS
 
-float nota1 = 7.2f; // float é usado para números decimais
-float nota2 = 8.3f;
-float nota3 = 9.1f;
+decimal pesoContainer = 18.75m;
+int veiculosNecessarios = (int) pesoContainer; // Conversão explícita: decimal para int corta a parte decimal (18.75 vira 18)
 
-float mediaDeNotas = (nota1 + nota2 + nota3) / 3; // Média das 3 notas (soma dividida pela quantidade de notas)
-
-Console.WriteLine("A média das notas é: " + mediaDeNotas); // Exibe a média das notas no console.
+Console.WriteLine("Veículos necessários: " + veiculosNecessarios);
