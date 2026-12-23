@@ -126,3 +126,23 @@ Console.WriteLine("Veículos necessários: " + veiculosNecessarios);
 **Saída:** `Veículos necessários: 18`
 
 **O que aprendi:** ao converter de um tipo maior para um menor (`decimal` para `int`), a conversão é explícita, com o tipo entre parênteses, e a parte decimal é cortada, sem arredondar. Também percebi que o resultado do exercício (18) não cobre toda a carga na vida real, porque sobram 0,75 tonelada.
+
+
+
+## Exercício 14: Controle de vidas em um jogo
+
+Simula as vidas de um jogador, que perde uma vida ao errar e ganha uma ao acertar, usando `--` e `++`.
+
+```csharp
+int vidas = 5;
+vidas--;
+vidas++;
+vidas++;
+int vidasFinais = vidas;
+
+Console.WriteLine("Vidas finais: " + vidasFinais);
+```
+
+**Saída:** `Vidas finais: 6`
+
+**O que aprendi:** o `++` e o `--` sozinhos em uma linha somam ou subtraem 1 da variável, e uma tabela de rastreio (valor depois de cada linha) ajuda a prever o resultado. A variável `vidasFinais` precisa ser declarada depois das mudanças, senão guarda o valor antigo.
