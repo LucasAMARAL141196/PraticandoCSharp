@@ -91,3 +91,22 @@ Console.WriteLine("A área do terreno é: " + area + " metros quadrados.");
 **Saída:** `A área do terreno é: 213,15 metros quadrados.`
 
 **O que aprendi:** o resultado do cálculo também vai em uma variável, e o código usa só as variáveis na conta, sem números soltos.
+
+
+## Exercício 12: Média de notas
+
+Calcula a média aritmética de três notas, usando `float`.
+
+```csharp
+float nota1 = 7.2f;
+float nota2 = 8.3f;
+float nota3 = 9.1f;
+
+float mediaDeNotas = (nota1 + nota2 + nota3) / 3;
+
+Console.WriteLine("A média das notas é: " + mediaDeNotas);
+```
+
+**Saída:** `A média das notas é: 8,2`
+
+**O que aprendi:** o `float` exige o sufixo `f` no número. Os parênteses fazem a soma acontecer antes da divisão, porque o C# calcula divisão e multiplicação antes de soma e subtração.
