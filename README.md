@@ -164,3 +164,30 @@ Console.WriteLine("O novo salário é de R$" + novoSalario.ToString("F2"));
 **Saída:** `O novo salário é de R$1650,00`
 
 **O que aprendi:** o `decimal` é o tipo indicado para dinheiro, e o número precisa do sufixo `m`. O `.ToString("F2")` formata o valor com sempre duas casas depois da vírgula.
+
+
+
+## Exercício 16: Calculando a área e o perímetro
+
+Calcula a área e o perímetro de um círculo a partir do raio, usando `double` e as fórmulas do enunciado.
+
+```csharp
+double valorDePi = 3.14159;
+double raio = 5.0;
+
+double areaDoCirculo = valorDePi * raio * raio;
+double perimetroDoCirculo = 2 * valorDePi * raio;
+
+Console.WriteLine("Raio: " + raio.ToString("F2"));
+Console.WriteLine("Área do círculo: " + areaDoCirculo.ToString("F2"));
+Console.WriteLine("Perímetro do círculo: " + perimetroDoCirculo.ToString("F2"));
+```
+
+**Saída:**
+```
+Raio: 5,00
+Área do círculo: 78,54
+Perímetro do círculo: 31,42
+```
+
+**O que aprendi:** uma fórmula matemática vira código com variáveis e multiplicações, sem números soltos além dos que fazem parte da própria fórmula. O `.ToString("F2")` controla como o número aparece, com sempre duas casas depois da vírgula.
