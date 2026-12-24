@@ -146,3 +146,21 @@ Console.WriteLine("Vidas finais: " + vidasFinais);
 **Saída:** `Vidas finais: 6`
 
 **O que aprendi:** o `++` e o `--` sozinhos em uma linha somam ou subtraem 1 da variável, e uma tabela de rastreio (valor depois de cada linha) ajuda a prever o resultado. A variável `vidasFinais` precisa ser declarada depois das mudanças, senão guarda o valor antigo.
+
+
+
+## Exercício 15: Aumento de salário
+
+Calcula o novo salário de um funcionário a partir de um percentual de aumento, usando `decimal`.
+
+```csharp
+decimal salarioAtual = 1500.0m;
+decimal percentualAumento = 10.0m;
+decimal novoSalario = salarioAtual + (salarioAtual * percentualAumento / 100);
+
+Console.WriteLine("O novo salário é de R$" + novoSalario.ToString("F2"));
+```
+
+**Saída:** `O novo salário é de R$1650,00`
+
+**O que aprendi:** o `decimal` é o tipo indicado para dinheiro, e o número precisa do sufixo `m`. O `.ToString("F2")` formata o valor com sempre duas casas depois da vírgula.
