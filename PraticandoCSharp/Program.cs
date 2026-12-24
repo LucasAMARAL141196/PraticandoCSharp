@@ -1,9 +1,10 @@
-﻿// EXERCÌCIO 14 - CONTROLE DE VIDAS EM UM JOGO
+﻿// EXERCÌCIO 15 - AUMENTO DE SALÁRIO
 
-int vidas = 5;// Inicialmente, o jogador tem 5 vidas
-vidas--;// O jogador perde uma vida
-vidas++;// O jogador ganha uma vida
-vidas++;// O jogador ganha mais uma vida
-int vidasFinais = vidas;// Armazena o número final de vidas do jogador
+decimal salarioAtual = 1500.0m;// Salário atual do funcionário
+decimal percentualAumento = 10.0m;// Percentual de aumento do salário
+decimal novoSalario = salarioAtual + (salarioAtual * percentualAumento / 100);// Cálculo do novo salário após o aumento
 
-Console.WriteLine("Vidas finais: " + vidasFinais);// Exibe o número final de vidas do jogador
+Console.WriteLine("O novo salário é de R$" + novoSalario.ToString("F2"));// Exibe o novo salário formatado com duas casas decimais
+
+// o .ToString("F2") é usado para formatar o valor do novo salário com duas casas decimais,
+// garantindo que seja exibido de forma adequada para valores monetários.
