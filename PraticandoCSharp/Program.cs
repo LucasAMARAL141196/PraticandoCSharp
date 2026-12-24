@@ -1,10 +1,14 @@
-﻿// EXERCÌCIO 15 - AUMENTO DE SALÁRIO
+﻿// EXERCÌCIO 16 - CALCULANDO A ÁREA E O PERÍMETRO
 
-decimal salarioAtual = 1500.0m;// Salário atual do funcionário
-decimal percentualAumento = 10.0m;// Percentual de aumento do salário
-decimal novoSalario = salarioAtual + (salarioAtual * percentualAumento / 100);// Cálculo do novo salário após o aumento
+double valorDePi = 3.14159; // Valor de Pi, aqui definido como 3.14159, mas poderia ser obtido de outras formas, como usando Math.PI.
+double raio = 5.0; // Raio do círculo, aqui definido como 5.0, mas poderia ser qualquer valor.
 
-Console.WriteLine("O novo salário é de R$" + novoSalario.ToString("F2"));// Exibe o novo salário formatado com duas casas decimais
+// Calculando a área do círculo usando a fórmula A = π * r², mas 
+double areaDoCirculo = valorDePi * raio * raio;
 
-// o .ToString("F2") é usado para formatar o valor do novo salário com duas casas decimais,
-// garantindo que seja exibido de forma adequada para valores monetários.
+// Calculando o perímetro do círculo usando a fórmula P = 2 * π * r
+double perimetroDoCirculo = 2 * valorDePi * raio;
+
+Console.WriteLine("Raio: " + raio.ToString("F2")); // Exibindo o valor do raio com duas casas decimais.
+Console.WriteLine("Área do círculo: " + areaDoCirculo.ToString("F2")); // Exibindo a área do círculo com duas casas decimais.
+Console.WriteLine("Perímetro do círculo: " + perimetroDoCirculo.ToString("F2")); // Exibindo o perímetro do círculo com duas casas decimais.
